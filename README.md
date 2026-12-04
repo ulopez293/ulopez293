@@ -1,8 +1,34 @@
-#  ⚛︎ 🦀 Hola, soy Ubaldo López
+<div align="center">
 
-Soy un desarrollador full stack especializado en **Rust**, **React** y **Next.js**. Me encanta escribir código limpio, escalable y optimizado para el rendimiento. Siempre estoy buscando mejorar mis habilidades y aplicar las mejores prácticas en mis proyectos.
+# ⚛︎ 🦀 Hola, soy Ubaldo López
 
-![Banner Next.js y Vercel](https://raw.githubusercontent.com/ulopez293/ulopez293/refs/heads/main/banner-rs.png)
+**Desarrollador full stack · Rust, React y Next.js · Fundador de [Vindle Studio](https://vindlestudio.com)**
+
+[![Vindle Studio](https://img.shields.io/badge/Vindle%20Studio-vindlestudio.com-c9a227?style=for-the-badge&logo=firefoxbrowser&logoColor=white)](https://vindlestudio.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ubaldo%20López-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ubaldo-lopez-87bb85160/)
+[![Facebook](https://img.shields.io/badge/Facebook-Vindle%20Studio-1877f2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/vindlestudio)
+
+</div>
+
+Escribo código limpio, escalable y pensado para el rendimiento. Trabajo con clientes en plataformas web y, en paralelo, desarrollo videojuegos bajo mi propio estudio.
+
+![Banner Rust](https://raw.githubusercontent.com/ulopez293/ulopez293/refs/heads/main/banner-rs.png)
+
+## 🎮 Conjurion: mi juego
+
+<a href="https://vindlestudio.com"><img src="https://vindlestudio.com/static/og-image.jpg" alt="Conjurion: estrategia por turnos de fantasía oscura" width="100%" /></a>
+
+**Conjurion** es un juego de estrategia por turnos y cartas coleccionables de fantasía oscura que desarrollo en solitario en **Vindle Studio**. Armas un mazo de runas (campeones, hechizos, reliquias y equipo), las invocas sobre un tablero táctico y luchas por controlar las fuentes de poder hasta derribar el santuario rival.
+
+- ⚔️ **Más de 1 600 campeones** repartidos en 8 facciones, cada uno con sus habilidades.
+- 🃏 **Mazos iniciales temáticos** por facción y un editor para armar los tuyos.
+- 📜 **Campaña con historia**, diálogos y escenas ilustradas.
+- 🤖 **IA rival** para entrenar, y modo en línea contra otros jugadores.
+- 🇪🇸 Totalmente en español.
+
+**Hecho con:** Rust 🦀 (motor propio sobre macroquad), servidor en Axum + Tokio con PostgreSQL, desplegado en Railway.
+
+👉 **Descárgalo gratis (beta abierta) en [vindlestudio.com](https://vindlestudio.com)**
 
 ## 🚀 Sobre mí
 - 💻 Trabajo con **Rust, React, Next.js y TypeScript**.
@@ -15,10 +41,12 @@ Soy un desarrollador full stack especializado en **Rust**, **React** y **Next.js
 ## 🛠️ Tech Stack
 - **Frontend:** React, Next.js, Tailwind CSS, ShadCN/UI
 - **Backend:** Node.js, Deno, Oak, Express, tRPC, Axum, Tokio, Serde, Fiber
+- **Videojuegos:** Rust, macroquad
 - **Base de Datos:** PostgreSQL, Prisma, PlanetScale, SQLx, SeaORM, Prisma Go Client
 - **Herramientas:** Git, Vercel, Railway, Shuttle rs, Zod, ESLint, Prettier
 
-## 🌎 Proyectos y plataformas:
+## 🌎 Proyectos y plataformas
+- 🎮 [Vindle Studio · Conjurion](https://vindlestudio.com)
 - 🌐 [Gestor de Despachos](https://gestordespachosfrontac.onrender.com)
 - 🌐 [Curanextgen](https://curanextgen.com)
 - 🌐 [Liderly](https://liderly.com/)
@@ -29,12 +57,14 @@ Soy un desarrollador full stack especializado en **Rust**, **React** y **Next.js
 - 🌐 [Jurista Servicios Legales](https://jurista.vercel.app/)
 - 🌐 [Gestion de Despachos Jurista](https://despacho.ijurista.com/)
 
-## 📜 Encuéntrame en:
-- [LinkedIn](https://www.linkedin.com/in/ubaldo-lopez-87bb85160/)
+## 📜 Encuéntrame en
+- 🎮 [Vindle Studio](https://vindlestudio.com): mi estudio de videojuegos
+- 📘 [Facebook de Vindle Studio](https://www.facebook.com/vindlestudio)
+- 💼 [LinkedIn](https://www.linkedin.com/in/ubaldo-lopez-87bb85160/)
 
 Siempre estoy abierto a colaborar en proyectos interesantes. 🚀
 
-## 💻 Apoya mi trabajo  
-Si te gusta lo que hago y quieres apoyarme, puedes hacer una donación aquí:  
+## 💻 Apoya mi trabajo
+Si te gusta lo que hago y quieres apoyarme, puedes hacer una donación aquí:
 
 [![Donar con PayPal](https://img.shields.io/badge/Donar%20con-PayPal-0070ba?style=for-the-badge&logo=paypal)](https://paypal.me/ulopez293/100MXN)
