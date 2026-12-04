@@ -12,10 +12,6 @@
 
 Escribo código limpio, escalable y pensado para el rendimiento. Trabajo con clientes en plataformas web y, en paralelo, desarrollo videojuegos bajo mi propio estudio.
 
-![Banner Rust](https://raw.githubusercontent.com/ulopez293/ulopez293/refs/heads/main/banner-rs.png)
-
-## 🎮 Conjurion: mi juego
-
 <a href="https://vindlestudio.com"><img src="https://vindlestudio.com/static/og-image.jpg" alt="Conjurion: estrategia por turnos de fantasía oscura" width="100%" /></a>
 
 **Conjurion** es un juego de estrategia por turnos y cartas coleccionables de fantasía oscura que desarrollo en solitario en **Vindle Studio**. Armas un mazo de runas (campeones, hechizos, reliquias y equipo), las invocas sobre un tablero táctico y luchas por controlar las fuentes de poder hasta derribar el santuario rival.
