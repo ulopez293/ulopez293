@@ -26,7 +26,7 @@ Escribo código limpio, escalable y pensado para el rendimiento. Trabajo con cli
 - 🤖 **IA rival** para entrenar, y modo en línea contra otros jugadores.
 - 🇪🇸 Totalmente en español.
 
-**Hecho con:** Rust 🦀 (motor propio sobre macroquad), servidor en Axum + Tokio con PostgreSQL, desplegado en Railway.
+**Hecho con:** Rust 🦀 (motor propio sobre macroquad), servidor en Axum + Tokio con PostgreSQL.
 
 👉 **Descárgalo gratis (beta abierta) en [vindlestudio.com](https://vindlestudio.com)**
 
