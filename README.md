@@ -26,6 +26,21 @@ Escribo código limpio, escalable y pensado para el rendimiento. Trabajo con cli
 
 👉 **Descárgalo gratis (beta abierta) en [vindlestudio.com](https://vindlestudio.com)**
 
+## 🛡️ Rusticida, mi antivirus en Rust
+
+<a href="https://ulopez293.github.io/rusticida/"><img src="https://ulopez293.github.io/rusticida/ventana.png" alt="Ventana de Rusticida, antivirus para Windows" width="100%" /></a>
+
+**Rusticida** es un antimalware para Windows que desarrollo en **Rust**. Analiza el equipo, vigila en segundo plano y aísla lo malicioso en cuarentena.
+
+- 🔎 **Detección por capas:** firmas, reglas YARA, heurística y comportamiento de los programas.
+- 🐀 **Busca troyanos de control remoto**, código inyectado en memoria y cifrado masivo típico del ransomware.
+- 🧩 **Revisa navegadores, Docker y código fuente** con trampas ocultas.
+- 🔄 **Se actualiza solo** con versiones firmadas.
+
+**Hecho con:** Rust 🦀, YARA-X y Tauri.
+
+👉 **Beta gratuita para Windows en [ulopez293.github.io/rusticida](https://ulopez293.github.io/rusticida/)**
+
 ## 🚀 Sobre mí
 - 💻 Trabajo con **Rust, React, Next.js y TypeScript**.
 - 🎨 Me gusta usar **Tailwind CSS** para estilos rápidos y mantenibles.
@@ -43,6 +58,7 @@ Escribo código limpio, escalable y pensado para el rendimiento. Trabajo con cli
 
 ## 🌎 Proyectos y plataformas
 - 🎮 [Vindle Studio · Conjurion](https://vindlestudio.com)
+- 🛡️ [Rusticida](https://ulopez293.github.io/rusticida/): antivirus para Windows
 - 🌐 [Gestor de Despachos](https://gestordespachosfrontac.onrender.com)
 - 🌐 [Curanextgen](https://curanextgen.com)
 - 🌐 [Liderly](https://liderly.com/)
