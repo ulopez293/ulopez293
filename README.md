@@ -28,18 +28,20 @@ Escribo código limpio, escalable y pensado para el rendimiento. Trabajo con cli
 
 ## 🛡️ Rusticida, mi antivirus en Rust
 
-<a href="https://ulopez293.github.io/rusticida/"><img src="https://ulopez293.github.io/rusticida/ventana.png" alt="Ventana de Rusticida, antivirus para Windows" width="100%" /></a>
+<a href="https://ulopez293.github.io/rusticida/"><img src="https://ulopez293.github.io/rusticida/ventana.png" alt="Ventana de Rusticida en Windows" width="100%" /></a>
 
-**Rusticida** es un antimalware para Windows que desarrollo en **Rust**. Analiza el equipo, vigila en segundo plano y aísla lo malicioso en cuarentena.
+**Rusticida** es un antimalware gratuito para **Windows**, en Rust, y para **Android**, en Kotlin. Analiza el equipo, vigila en segundo plano y aísla lo malicioso en cuarentena.
 
 - 🔎 **Detección por capas:** firmas, reglas YARA, heurística y comportamiento de los programas.
+- 🕵️ **Busca programas espía** y los rastros que dejan los de uso policial, en el PC y en el teléfono.
+- 💬 **Explica cada detección:** qué es el fichero, de dónde salió y si es el original de su autor.
 - 🐀 **Busca troyanos de control remoto**, código inyectado en memoria y cifrado masivo típico del ransomware.
 - 🧩 **Revisa navegadores, Docker y código fuente** con trampas ocultas.
 - 🔄 **Se actualiza solo** con versiones firmadas.
 
-**Hecho con:** Rust 🦀, YARA-X y Tauri.
+**Hecho con:** Rust 🦀, YARA-X, Tauri y Kotlin.
 
-👉 **Beta gratuita para Windows en [ulopez293.github.io/rusticida](https://ulopez293.github.io/rusticida/)**
+👉 **Beta gratuita para Windows y Android en [ulopez293.github.io/rusticida](https://ulopez293.github.io/rusticida/)**
 
 ## 🚀 Sobre mí
 - 💻 Trabajo con **Rust, React, Next.js y TypeScript**.
@@ -58,7 +60,7 @@ Escribo código limpio, escalable y pensado para el rendimiento. Trabajo con cli
 
 ## 🌎 Proyectos y plataformas
 - 🎮 [Vindle Studio · Conjurion](https://vindlestudio.com)
-- 🛡️ [Rusticida](https://ulopez293.github.io/rusticida/): antivirus para Windows
+- 🛡️ [Rusticida](https://ulopez293.github.io/rusticida/): antivirus para Windows y Android
 - 🌐 [Gestor de Despachos](https://gestordespachosfrontac.onrender.com)
 - 🌐 [Curanextgen](https://curanextgen.com)
 - 🌐 [Liderly](https://liderly.com/)
@@ -79,4 +81,4 @@ Siempre estoy abierto a colaborar en proyectos interesantes. 🚀
 ## 💻 Apoya mi trabajo
 Si te gusta lo que hago y quieres apoyarme, puedes hacer una donación aquí:
 
-[![Donar con PayPal](https://img.shields.io/badge/Donar%20con-PayPal-0070ba?style=for-the-badge&logo=paypal)](https://paypal.me/ulopez293/100MXN)
+[![Donar con PayPal](https://img.shields.io/badge/Donar%20con-PayPal-0070ba?style=for-the-badge&logo=paypal)](https://www.paypal.com/paypalme/ulopez293/100MXN)
