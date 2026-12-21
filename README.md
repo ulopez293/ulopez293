@@ -43,22 +43,22 @@ Escribo código limpio, escalable y pensado para el rendimiento. Trabajo con cli
 
 👉 **Beta gratuita para Windows y Android en [ulopez293.github.io/rusticida](https://ulopez293.github.io/rusticida/)**
 
-## 🖥️ RustOS, mi sistema operativo en Rust
+## 🐉 RuxOS, mi sistema operativo en Rust
 
-<a href="https://ulopez293.github.io/RustOS/"><img src="https://ulopez293.github.io/RustOS/captura.png" alt="Consola de RustOS con las protecciones de CPU activas" width="100%" /></a>
+<a href="https://ulopez293.github.io/RuxOS/"><img src="https://ulopez293.github.io/RuxOS/banner.png" alt="RuxOS: blindado desde el kernel, con kernel propio escrito desde cero en Rust" width="100%" /></a>
 
-**RustOS** es un sistema operativo escrito desde cero en **Rust**, con la seguridad primero. Arranca en PCs con BIOS o UEFI, en una máquina virtual o desde una USB. Su meta: **ser más seguro y más rápido que Linux**.
+**RuxOS** es un sistema operativo con **kernel propio, escrito desde cero en Rust**: no está basado en Linux. Arranca en PCs con BIOS o UEFI, en una máquina virtual o desde una USB. Su meta: **ser más seguro y más rápido que Linux**.
 
-- 🧱 **Protecciones de CPU desde el arranque:** NX, WP, SMEP, SMAP y UMIP, con heap no ejecutable.
-- 🔐 **Cuentas protegidas:** contraseñas con PBKDF2-HMAC-SHA256 y sal aleatoria, sin contraseñas de fábrica.
-- 🚫 **Contra fuerza bruta:** bloqueo exponencial tras varios fallos y mensajes que no revelan si un usuario existe.
+- 🛡️ **6/6 ataques bloqueados:** trae programas que atacan al propio sistema (leer el kernel, inyectar código, colgar el equipo...) y el kernel los detiene todos.
+- 🧩 **Programas aislados:** cada uno corre en modo usuario con su propia memoria, que se borra al terminar.
+- 🧱 **Protecciones de CPU desde el arranque:** NX, WP, SMEP, SMAP y UMIP, con W^X en todo el sistema.
+- 🔐 **Cuentas protegidas:** contraseñas con PBKDF2-HMAC-SHA256, sin contraseñas de fábrica y con bloqueo contra fuerza bruta.
 - 👮 **Roles y auditoría:** las órdenes de administrador piden la contraseña otra vez y todo queda registrado.
-- 🧪 **Autoprueba criptográfica** de SHA-256, HMAC y PBKDF2 en cada arranque.
-- 🗺️ **Próximamente:** programas en modo usuario, interfaz gráfica, red segura e integración con Rusticida.
+- 🗺️ **Próximamente:** multitarea, disco con actualizaciones firmadas, USB, escritorio gráfico e integración con Rusticida.
 
-**Hecho con:** Rust 🦀, `no_std`, x86_64 y bootloader.
+**Hecho con:** Rust 🦀, `no_std`, x86_64, kernel propio.
 
-👉 **Versión alfa gratuita en [ulopez293.github.io/RustOS](https://ulopez293.github.io/RustOS/)**
+👉 **Versión alfa gratuita en [ulopez293.github.io/RuxOS](https://ulopez293.github.io/RuxOS/)**
 
 ## 🚀 Sobre mí
 - 💻 Trabajo con **Rust, React, Next.js y TypeScript**.
@@ -78,7 +78,7 @@ Escribo código limpio, escalable y pensado para el rendimiento. Trabajo con cli
 ## 🌎 Proyectos y plataformas
 - 🎮 [Vindle Studio · Conjurion](https://vindlestudio.com)
 - 🛡️ [Rusticida](https://ulopez293.github.io/rusticida/): antivirus para Windows y Android
-- 🖥️ [RustOS](https://ulopez293.github.io/RustOS/): sistema operativo seguro escrito en Rust
+- 🐉 [RuxOS](https://ulopez293.github.io/RuxOS/): sistema operativo con kernel propio escrito en Rust
 - 🌐 [Gestor de Despachos](https://gestordespachosfrontac.onrender.com)
 - 🌐 [Curanextgen](https://curanextgen.com)
 - 🌐 [Liderly](https://liderly.com/)
