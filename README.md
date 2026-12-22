@@ -59,7 +59,7 @@ Escribo código limpio, escalable y pensado para el rendimiento. Trabajo con cli
 
 **Hecho con:** Rust 🦀, kernel de Linux, Landlock, seccomp.
 
-👉 **[Descarga la versión de prueba 0.9.0](https://ulopez293.github.io/RuxOS/#probar)** (probada solo en máquina virtual)
+👉 **[Descarga la versión de prueba 0.9.1](https://ulopez293.github.io/RuxOS/#probar)** (probada solo en máquina virtual)
 
 ## 🚀 Sobre mí
 - 💻 Trabajo con **Rust, React, Next.js y TypeScript**.
