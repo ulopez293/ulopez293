@@ -56,7 +56,10 @@ Escribo código limpio, escalable y pensado para el rendimiento. Trabajo con cli
 - 👮 **Roles y auditoría:** las órdenes de administrador piden la contraseña otra vez y todo queda registrado.
 - 🐧 **Ejecuta programas de Linux sin ser Linux:** herramientas de consola como `wc`, `cat` o `base64`, con una capa de compatibilidad propia.
 - ✍️ **Multitarea, archivos cifrados y programas firmados** con Ed25519.
-- 🗺️ **Próximamente:** actualizaciones firmadas del sistema, USB, escritorio gráfico e integración con Rusticida.
+- 🖥️ **Escritorio propio:** ventanas, ratón, siete aplicaciones y teclado en español.
+- 🤖 **Red y Claude con permisos:** el asistente puede actuar en el sistema, pero cada acción la apruebas tú.
+- 💼 **RuxOS Trabajo:** otra edición, sobre Ubuntu (con Linux), con Teams, VS Code, Claude, WorkSpaces y Docker.
+- 🗺️ **Próximamente:** actualizaciones firmadas del sistema, USB e integración con Rusticida.
 
 **Hecho con:** Rust 🦀, `no_std`, x86_64, kernel propio.
 
