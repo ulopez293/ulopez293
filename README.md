@@ -49,12 +49,14 @@ Escribo código limpio, escalable y pensado para el rendimiento. Trabajo con cli
 
 **RuxOS** es un sistema operativo con **kernel propio, escrito desde cero en Rust**: no está basado en Linux. Arranca en PCs con BIOS o UEFI, en una máquina virtual o desde una USB. Su meta: **ser más seguro y más rápido que Linux**.
 
-- 🛡️ **6/6 ataques bloqueados:** trae programas que atacan al propio sistema (leer el kernel, inyectar código, colgar el equipo...) y el kernel los detiene todos.
+- 🛡️ **8/8 ataques bloqueados:** trae programas que atacan al propio sistema (leer el kernel, inyectar código, colgar el equipo...) y el kernel los detiene todos.
 - 🧩 **Programas aislados:** cada uno corre en modo usuario con su propia memoria, que se borra al terminar.
 - 🧱 **Protecciones de CPU desde el arranque:** NX, WP, SMEP, SMAP y UMIP, con W^X en todo el sistema.
 - 🔐 **Cuentas protegidas:** contraseñas con PBKDF2-HMAC-SHA256, sin contraseñas de fábrica y con bloqueo contra fuerza bruta.
 - 👮 **Roles y auditoría:** las órdenes de administrador piden la contraseña otra vez y todo queda registrado.
-- 🗺️ **Próximamente:** multitarea, disco con actualizaciones firmadas, USB, escritorio gráfico e integración con Rusticida.
+- 🐧 **Ejecuta programas de Linux sin ser Linux:** herramientas de consola como `wc`, `cat` o `base64`, con una capa de compatibilidad propia.
+- ✍️ **Multitarea, archivos cifrados y programas firmados** con Ed25519.
+- 🗺️ **Próximamente:** actualizaciones firmadas del sistema, USB, escritorio gráfico e integración con Rusticida.
 
 **Hecho con:** Rust 🦀, `no_std`, x86_64, kernel propio.
 
