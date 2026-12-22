@@ -45,25 +45,19 @@ Escribo código limpio, escalable y pensado para el rendimiento. Trabajo con cli
 
 ## 🐉 RuxOS, mi sistema operativo en Rust
 
-<a href="https://ulopez293.github.io/RuxOS/"><img src="https://ulopez293.github.io/RuxOS/banner.png" alt="RuxOS: blindado desde el kernel, con kernel propio escrito desde cero en Rust" width="100%" /></a>
+<a href="https://ulopez293.github.io/RuxOS/"><img src="https://ulopez293.github.io/RuxOS/banner.png?v=9" alt="RuxOS: el kernel de Linux con un sistema propio y blindado en Rust" width="100%" /></a>
 
-**RuxOS** es un sistema operativo con **kernel propio, escrito desde cero en Rust**: no está basado en Linux. Arranca en PCs con BIOS o UEFI, en una máquina virtual o desde una USB. Su meta: **ser más seguro y más rápido que Linux**.
+**RuxOS** usa el **kernel de Linux**, sin modificar, y encima un **sistema propio escrito en Rust**. No parte de Ubuntu ni de otra distribución. Su idea: cada programa corre encerrado y solo ve lo que tú le das.
 
-- 🛡️ **8/8 ataques bloqueados:** trae programas que atacan al propio sistema (leer el kernel, inyectar código, colgar el equipo...) y el kernel los detiene todos.
-- 🧩 **Programas aislados:** cada uno corre en modo usuario con su propia memoria, que se borra al terminar.
-- 🧱 **Protecciones de CPU desde el arranque:** NX, WP, SMEP, SMAP y UMIP, con W^X en todo el sistema.
-- 🔐 **Cuentas protegidas:** contraseñas con PBKDF2-HMAC-SHA256, sin contraseñas de fábrica y con bloqueo contra fuerza bruta.
-- 👮 **Roles y auditoría:** las órdenes de administrador piden la contraseña otra vez y todo queda registrado.
-- 🐧 **Ejecuta programas de Linux sin ser Linux:** herramientas de consola como `wc`, `cat` o `base64`, con una capa de compatibilidad propia.
-- ✍️ **Multitarea, archivos cifrados y programas firmados** con Ed25519.
-- 🖥️ **Escritorio propio:** ventanas, ratón, siete aplicaciones y teclado en español.
-- 🤖 **Red y Claude con permisos:** el asistente puede actuar en el sistema, pero cada acción la apruebas tú.
-- 💼 **RuxOS Trabajo:** otra edición, sobre Ubuntu (con Linux), con Teams, VS Code, Claude, WorkSpaces y Docker.
-- 🗺️ **Próximamente:** actualizaciones firmadas del sistema, USB e integración con Rusticida.
+- 📦 **Cada programa, en su caja:** sin red, sin ver tus archivos y sin poder crear otros procesos.
+- 🛡️ **35 de 35 ataques de prueba bloqueados** por un programa hecho para intentar escapar.
+- ↩️ **Archivos con vuelta atrás:** si un programa falla mientras escribe, tu archivo queda como estaba.
+- 🗺️ **Próximamente:** disco cifrado, red por programa, actualizaciones firmadas, escritorio y Claude con permisos.
+- 🗄️ **Kernel anterior:** hasta la v0.8 tenía un kernel propio escrito desde cero. Está archivado y se puede descargar.
 
-**Hecho con:** Rust 🦀, `no_std`, x86_64, kernel propio.
+**Hecho con:** Rust 🦀, kernel de Linux, Landlock, seccomp.
 
-👉 **Versión alfa gratuita en [ulopez293.github.io/RuxOS](https://ulopez293.github.io/RuxOS/)**
+👉 **En desarrollo. Avances en [ulopez293.github.io/RuxOS](https://ulopez293.github.io/RuxOS/)**
 
 ## 🚀 Sobre mí
 - 💻 Trabajo con **Rust, React, Next.js y TypeScript**.
@@ -83,7 +77,7 @@ Escribo código limpio, escalable y pensado para el rendimiento. Trabajo con cli
 ## 🌎 Proyectos y plataformas
 - 🎮 [Vindle Studio · Conjurion](https://vindlestudio.com)
 - 🛡️ [Rusticida](https://ulopez293.github.io/rusticida/): antivirus para Windows y Android
-- 🐉 [RuxOS](https://ulopez293.github.io/RuxOS/): sistema operativo con kernel propio escrito en Rust
+- 🐉 [RuxOS](https://ulopez293.github.io/RuxOS/): sistema operativo en Rust sobre el kernel de Linux
 - 🌐 [Gestor de Despachos](https://gestordespachosfrontac.onrender.com)
 - 🌐 [Curanextgen](https://curanextgen.com)
 - 🌐 [Liderly](https://liderly.com/)
