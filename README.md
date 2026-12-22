@@ -49,15 +49,17 @@ Escribo código limpio, escalable y pensado para el rendimiento. Trabajo con cli
 
 **RuxOS** usa el **kernel de Linux**, sin modificar, y encima un **sistema propio escrito en Rust**. No parte de Ubuntu ni de otra distribución. Su idea: cada programa corre encerrado y solo ve lo que tú le das.
 
-- 📦 **Cada programa, en su caja:** sin red, sin ver tus archivos y sin poder crear otros procesos.
-- 🛡️ **35 de 35 ataques de prueba bloqueados** por un programa hecho para intentar escapar.
+- 🖥️ **Escritorio propio en Rust:** archivos, internet en modo lectura, notas, terminal, ajustes y Claude con permisos.
+- 📦 **Cada programa, en su caja:** sin red, sin ver tus archivos y sin poder crear otros procesos, salvo lo que tú le des.
+- 🛡️ **51 de 51 ataques de prueba bloqueados** por un programa hecho para intentar escapar.
+- 🔐 **Disco cifrado y arranque firmado,** con actualizaciones que vuelven atrás solas si fallan.
 - ↩️ **Archivos con vuelta atrás:** si un programa falla mientras escribe, tu archivo queda como estaba.
-- 🗺️ **Próximamente:** disco cifrado, red por programa, actualizaciones firmadas, escritorio y Claude con permisos.
+- 🗺️ **Próximamente:** wifi, sonido y un navegador completo.
 - 🗄️ **Kernel anterior:** hasta la v0.8 tenía un kernel propio escrito desde cero. Está archivado y se puede descargar.
 
 **Hecho con:** Rust 🦀, kernel de Linux, Landlock, seccomp.
 
-👉 **En desarrollo. Avances en [ulopez293.github.io/RuxOS](https://ulopez293.github.io/RuxOS/)**
+👉 **[Descarga la versión de prueba 0.9.0](https://ulopez293.github.io/RuxOS/#probar)** (probada solo en máquina virtual)
 
 ## 🚀 Sobre mí
 - 💻 Trabajo con **Rust, React, Next.js y TypeScript**.
