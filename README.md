@@ -80,7 +80,6 @@ Escribo código limpio, escalable y pensado para el rendimiento. Trabajo con cli
 - 🎮 [Vindle Studio · Conjurion](https://vindlestudio.com)
 - 🛡️ [Rusticida](https://ulopez293.github.io/rusticida/): antivirus para Windows y Android
 - 🐉 [RuxOS](https://ulopez293.github.io/RuxOS/): sistema operativo en Rust sobre el kernel de Linux
-- 🌐 [Gestor de Despachos](https://gestordespachosfrontac.onrender.com)
 - 🌐 [Curanextgen](https://curanextgen.com)
 - 🌐 [Liderly](https://liderly.com/)
 - 🌐 [PeerMentoring](https://pm.tecmilab.com.mx)
